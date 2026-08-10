@@ -2,7 +2,7 @@
 
 **Computer Science Student · Networking · IT Infrastructure · Server Development**
 
-Computer Science student interested in networking, IT support, Linux, infrastructure, and server development.
+Computer Science student interested in networking, IT support, Linux, infrastructure and server development.
 
 ### Focus
 
@@ -31,7 +31,7 @@ Computer Science student interested in networking, IT support, Linux, infrastruc
 
 ### Future Goal
 
-Become a **Cybersecurity Expert** with a strong foundation in networking, infrastructure, and system security.
+Become a **Cybersecurity Expert** with a strong foundation in networking, infrastructure and system security.
 
 ### Connect
 
