@@ -29,6 +29,10 @@ Computer Science student interested in networking, IT support, Linux, infrastruc
 
 `NOC Engineer` · `Network Support Engineer` · `IT Support Engineer`
 
+### Future Goal
+
+Become a **Cybersecurity Expert** with a strong foundation in networking, infrastructure, and system security.
+
 ### Connect
 
 [Email](mailto:ishtiaqhimel11@gmail.com)
