@@ -1,40 +1,34 @@
-# Hi there, I'm Ishtiaq 👋
+# Ishtiaq Islam Himel
 
-###  CS Student •  Vibe Coder •  Gamer • Rust Game Server Dev
----
+**Computer Science Student · Networking · IT Infrastructure · Server Development**
 
-## 👨‍💻 About Me
+Computer Science student interested in networking, IT support, Linux, infrastructure, and server development.
 
-Computer Science student, building things from ideas in my head.
+### Focus
 
-I like coding, gaming, servers, PC Hardware, networking, and trying new things.
-Sometimes I make something useful or something useless, either way I learn something. 😄
+- Networking & IT Support
+- Linux & System Administration
+- Rust Server Development
+- Automation & Scripting
+- Network Security
 
-Currently learning the following:
+### Tech
 
-- Software & Web Development
--  Rust Server Development
--  Server Management & Infrastructure
--  Linux & System Administration
--  Automation & Scripting
--  Networking & IT
--  AI assisted / Vibe Coding
----
+`C++` `Python` `JavaScript` `HTML` `CSS`  
+`Linux` `Windows` `Git` `Cisco Packet Tracer`  
+`TCP/IP` `Subnetting` `Routing` `Switching` `RCON` `Oxide/uMod`
 
-## 🛠️ Tech Stack
+### Projects
 
-### 💻 Programming & Web
+- Rust Server Infrastructure
+- Networking Labs
+- IT & System Administration Labs
+- Server Management & Automation
 
-### 🖥️ Systems & Tools
+### Career
 
-### 🌐 Networking & Servers
+`NOC Engineer` · `Network Support Engineer` · `IT Support Engineer`
 
-```text
-Cisco Packet Tracer
-IP Addressing & Subnetting
-Router & Switch Configuration
-Linux
-Virtual Machines
-Windows Administration
-Rust Dedicated Servers
-Server Configuration & Management
+### Connect
+
+[Email](mailto:ishtiaqhimel11@gmail.com)
