@@ -8,7 +8,7 @@ Computer Science student interested in networking, IT support, Linux, infrastruc
 
 - Networking & IT Support
 - Linux & System Administration
-- Rust Server Development
+- Rust Game Server Development
 - Automation & Scripting
 - Network Security
 
@@ -20,7 +20,7 @@ Computer Science student interested in networking, IT support, Linux, infrastruc
 
 ### Projects
 
-- Rust Server Infrastructure
+- Rust Game Server Infrastructure
 - Networking Labs
 - IT & System Administration Labs
 - Server Management & Automation
